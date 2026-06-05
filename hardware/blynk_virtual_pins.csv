@@ -1,0 +1,19 @@
+VirtualPin,Direction,Meaning
+V0,Input/Output,Roof auto/manual mode
+V1,Input/Output,Roof target/open-close state
+V2,Input/Output,Fan auto/manual mode
+V3,Input/Output,Fan manual target/state
+V4,Output,Fan current telemetry
+V5,Input/Output,Water pump auto/manual mode
+V6,Input/Output,Water pump manual target/actual state
+V7,Input/Output,Fertilizer pump target/state
+V8,Output,Temperature telemetry; also used by pump status message in current code
+V9,Input/Output,Light/heating auto/manual mode
+V10,Output,Weather/rain state text
+V12,Output,Humidity telemetry
+V13,Input/Output,Light/heating target/state
+V14,Output,Soil moisture wet/dry state
+V15,Input,Curtain auto/manual mode
+V16,Input,Curtain target open/close state
+V17,Output,Left servo current telemetry
+V18,Output,Right servo current telemetry

@@ -1,0 +1,14 @@
+Component,Quantity,Role,Notes
+ESP32 development board,1,Main controller,Arduino framework
+PCA9685 servo driver,1,Servo PWM driver,I2C address 0x40
+Servo motor,2,Roof/awning mechanism,Left and right channels
+DHT11,1,Temperature/humidity sensor,GPIO 27
+Rain sensor module,1,Rain detection,Analog input
+Soil moisture sensor,1,Soil wet/dry detection,Analog input
+ACS712 current sensor,3,Current monitoring/protection,Left servo/right servo/fan
+Relay module,5,Switching loads,Fan/pumps/light/curtain power
+DC motor,1,Curtain motor,Driven by L298N
+L298N motor driver,1,Curtain direction/PWM,IN1/IN2/ENA
+Ultrasonic sensor,1,Curtain position feedback,TRIG/ECHO
+Light sensor,1,Curtain automation,Analog input
+External power supply,1+,Motors/servos/relays,Must share ground with ESP32

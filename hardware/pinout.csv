@@ -1,0 +1,20 @@
+Name,GPIO,Direction,Purpose
+CHAN_CAMBIEN1,32,Input,ACS712 left servo current
+CHAN_CAMBIEN2,35,Input,ACS712 right servo current
+CHAN_CAMBIEN3,39,Input,ACS712 fan current
+CAMBIENMUA,34,Input,Rain sensor
+CAMBIENDAT,33,Input,Soil moisture sensor
+DHTPIN,27,Input,DHT11 temperature/humidity
+RELAY_QUAT,16,Output,Fan relay
+RELAY_MAYBOM_NUOC,26,Output,Water pump relay
+RELAY_MAYBOM_PHAN,5,Output,Fertilizer pump relay
+RELAY_DEN,12,Output,Light/heating relay
+CAM_BIEN_ANH_SANG,36,Input,Light sensor for curtain
+RELAY_REM,13,Output,Curtain relay
+L298N_IN1,19,Output,L298N direction input 1
+L298N_IN2,15,Output,L298N direction input 2
+L298N_ENA,25,Output,L298N enable/PWM
+TRIG_PIN,14,Output,Ultrasonic trigger
+ECHO_PIN,23,Input,Ultrasonic echo
+PCA_SDA,21,I2C,PCA9685 SDA
+PCA_SCL,22,I2C,PCA9685 SCL

@@ -1,0 +1,14 @@
+# Secret config
+Config.h
+
+# Arduino build/cache
+build/
+.vscode/
+*.bin
+*.elf
+*.map
+*.hex
+
+# OS files
+.DS_Store
+Thumbs.db

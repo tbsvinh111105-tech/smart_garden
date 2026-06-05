@@ -1,0 +1,13 @@
+name: Basic checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  repository-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run repository checks
+        run: bash scripts/check_repo.sh
